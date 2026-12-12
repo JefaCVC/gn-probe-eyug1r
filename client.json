@@ -1,0 +1,8 @@
+{
+  "client_id": "https://jefacvc.github.io/gn-probe-eyug1r/client.json",
+  "client_name": "gn-oauth-probe",
+  "redirect_uris": ["https://jefacvc.github.io/gn-probe-eyug1r/callback.html"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
